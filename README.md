@@ -2,6 +2,8 @@
 
 *The Alchemist's Trial*
 
+Full game available at https://bottle-cipher.vercel.app/
+
 A logic puzzle game built in React for my portfolio website. Six colored vials sit on a rack, and your job is to rearrange them to match a hidden formula. After each guess you get feedback on how close you are. Pick one of three difficulty modes, then work toward the solution through deduction and swaps.
 
 ## How to Play
